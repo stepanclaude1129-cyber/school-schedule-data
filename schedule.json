@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "lessons": [
+    {
+      "number": 1,
+      "subject": "Геометрия",
+      "room": "301",
+      "start": "08:00",
+      "end": "08:40"
+    },
+    {
+      "number": 2,
+      "subject": "Ин. язык",
+      "room": "109",
+      "start": "08:45",
+      "end": "09:25"
+    },
+    {
+      "number": 3,
+      "subject": "Ин. язык",
+      "room": "109",
+      "start": "09:55",
+      "end": "10:35"
+    },
+    {
+      "number": 4,
+      "subject": "Физика",
+      "room": "306",
+      "start": "10:45",
+      "end": "11:25"
+    },
+    {
+      "number": 5,
+      "subject": "Физ-ра",
+      "room": "304",
+      "start": "11:35",
+      "end": "12:15"
+    }
+  ]
+}
