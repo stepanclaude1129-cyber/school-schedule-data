@@ -2,40 +2,13 @@
   "version": 1,
   "updatedAt": "2026-12-18",
   "lessons": [
-    {
-      "number": 1,
-      "subject": "Геометрия",
-      "room": "301",
-      "start": "08:00",
-      "end": "08:40"
-    },
-    {
-      "number": 2,
-      "subject": "Ин. язык",
-      "room": "109",
-      "start": "08:45",
-      "end": "09:25"
-    },
-    {
-      "number": 3,
-      "subject": "Ин. язык",
-      "room": "109",
-      "start": "09:55",
-      "end": "10:35"
-    },
-    {
-      "number": 4,
-      "subject": "Физика",
-      "room": "306",
-      "start": "10:45",
-      "end": "11:25"
-    },
-    {
-      "number": 5,
-      "subject": "Физ-ра",
-      "room": "304",
-      "start": "11:35",
-      "end": "12:15"
-    }
+    {"number": 1, "subject": "Геометрия", "room": "301", "start": "08:00", "end": "08:40"},
+    {"number": 2, "subject": "Ин. язык", "room": "109", "start": "08:45", "end": "09:25"},
+    {"number": 3, "subject": "Ин. язык", "room": "109", "start": "09:55", "end": "10:35"},
+    {"number": 4, "subject": "Физика", "room": "306", "start": "10:45", "end": "11:25"},
+    {"number": 5, "subject": "Физ-ра", "room": "304", "start": "11:35", "end": "12:15"},
+    {"number": 6, "subject": "История", "room": "205", "start": "12:25", "end": "13:05"},
+    {"number": 7, "subject": "Информатика", "room": "210", "start": "13:15", "end": "13:55"},
+    {"number": 8, "subject": "Обществознание", "room": "204", "start": "14:05", "end": "14:45"}
   ]
 }
