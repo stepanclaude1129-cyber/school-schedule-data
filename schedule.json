@@ -1,62 +1,49 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-20",
+  "forTomorrow": true,
   "lessons": [
     {
       "number": 1,
-      "subject": "Математика",
-      "room": "201",
+      "subject": "Роб",
+      "room": "301",
       "start": "08:00",
       "end": "08:40"
     },
     {
       "number": 2,
-      "subject": "Русский язык",
-      "room": "202",
-      "start": "08:50",
-      "end": "09:30"
+      "subject": "История",
+      "room": "303",
+      "start": "08:45",
+      "end": "09:25"
     },
     {
       "number": 3,
-      "subject": "История",
-      "room": "203",
-      "start": "09:40",
-      "end": "10:20"
+      "subject": "Биология",
+      "room": "303",
+      "start": "09:55",
+      "end": "10:35"
     },
     {
       "number": 4,
-      "subject": "Английский язык",
-      "room": "204",
-      "start": "10:30",
-      "end": "11:10"
+      "subject": "Русский язык",
+      "room": "301",
+      "start": "10:45",
+      "end": "11:25"
     },
     {
       "number": 5,
-      "subject": "Физика",
-      "room": "205",
-      "start": "11:20",
-      "end": "12:00"
+      "subject": "География",
+      "room": "301",
+      "start": "11:35",
+      "end": "12:15"
     },
     {
       "number": 6,
-      "subject": "География",
-      "room": "206",
-      "start": "12:10",
-      "end": "12:50"
-    },
-    {
-      "number": 7,
-      "subject": "Биология",
-      "room": "207",
-      "start": "13:00",
-      "end": "13:40"
-    },
-    {
-      "number": 8,
-      "subject": "Информатика",
-      "room": "208",
-      "start": "13:50",
-      "end": "14:30"
+      "subject": "Основы информ. культ. школ.",
+      "room": "306",
+      "start": "12:25",
+      "end": "13:05"
     }
   ]
 }
