@@ -1,49 +1,63 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
-  "forTomorrow": false,
+  "updatedAt": "2026-12-23",
+  "forTomorrow": true,
   "lessons": [
     {
       "number": 1,
-      "subject": "РОВ",
+      "subject": "Алгебра",
       "room": "301",
       "start": "08:00",
       "end": "08:40"
     },
     {
       "number": 2,
-      "subject": "История",
-      "room": "303",
+      "subject": "Технология",
+      "room": "112",
       "start": "08:45",
       "end": "09:25"
     },
     {
       "number": 3,
-      "subject": "Биология",
-      "room": "303",
+      "subject": "Химия",
+      "room": "308",
       "start": "09:55",
       "end": "10:35"
     },
     {
       "number": 4,
-      "subject": "Русский язык",
-      "room": "301",
+      "subject": "Биология",
+      "room": "303",
       "start": "10:45",
       "end": "11:25"
     },
     {
       "number": 5,
-      "subject": "География",
-      "room": "301",
+      "subject": "Физика",
+      "room": "306",
       "start": "11:35",
       "end": "12:15"
     },
     {
       "number": 6,
-      "subject": "Информатика",
-      "room": "306",
+      "subject": "Музыка",
+      "room": "109",
       "start": "12:25",
       "end": "13:05"
+    },
+    {
+      "number": 7,
+      "subject": "ОБЗР",
+      "room": "205",
+      "start": "13:10",
+      "end": "13:50"
+    },
+    {
+      "number": 8,
+      "subject": "РМГ",
+      "room": "301",
+      "start": "13:55",
+      "end": "14:35"
     }
   ]
 }
