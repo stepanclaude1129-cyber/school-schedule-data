@@ -1,63 +1,56 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
-  "forTomorrow": true,
+  "updatedAt": "2026-12-25",
+  "forTomorrow": false,
   "lessons": [
     {
       "number": 1,
-      "subject": "Алгебра",
+      "subject": "Геометрия",
       "room": "301",
       "start": "08:00",
       "end": "08:40"
     },
     {
       "number": 2,
-      "subject": "Технология",
-      "room": "112",
+      "subject": "История",
+      "room": "308",
       "start": "08:45",
       "end": "09:25"
     },
     {
       "number": 3,
-      "subject": "Химия",
-      "room": "308",
+      "subject": "Ин. язык",
+      "room": "109",
       "start": "09:55",
       "end": "10:35"
     },
     {
       "number": 4,
-      "subject": "Биология",
-      "room": "303",
+      "subject": "Физика",
+      "room": "306",
       "start": "10:45",
       "end": "11:25"
     },
     {
       "number": 5,
-      "subject": "Физика",
-      "room": "306",
+      "subject": "Физ-ра",
+      "room": "304",
       "start": "11:35",
       "end": "12:15"
     },
     {
       "number": 6,
-      "subject": "Музыка",
-      "room": "109",
+      "subject": "История",
+      "room": "303",
       "start": "12:25",
       "end": "13:05"
     },
     {
       "number": 7,
-      "subject": "ОБЗР",
-      "room": "205",
+      "subject": "Ин. язык",
+      "room": "109",
       "start": "13:10",
       "end": "13:50"
-    },
-    {
-      "number": 8,
-      "subject": "РМГ",
-      "room": "301",
-      "start": "13:55",
-      "end": "14:35"
     }
   ]
 }
